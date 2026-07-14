@@ -1,0 +1,22 @@
+{
+  "name": "Opus Zen 2.0",
+  "version": "1.3.0",
+  "description": "Opus Zen 2.0 setup wizard — configure AI IDEs to use Opus Zen 2.0 API gateway",
+  "main": "index.js",
+  "bin": {
+    "Opus Zen 2.0": "./index.js"
+  },
+  "keywords": [
+    "Opus Zen 2.0",
+    "claude",
+    "ai",
+    "ide",
+    "setup",
+    "anthropic",
+    "mcp"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
